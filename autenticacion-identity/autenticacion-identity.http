@@ -1,0 +1,28 @@
+@autenticacion_identity_HostAddress = http://localhost:5189
+
+POST {{autenticacion_identity_HostAddress}}/auth/register/
+Accept: application/json
+Content-Type: application/json
+{
+    "name": "testuser1",
+    "password": "Test@123"
+}
+###
+POST {{autenticacion_identity_HostAddress}}/auth/login/
+Accept: application/json
+Content-Type: application/json
+{
+    "name": "testuser1",
+    "password": "Test@123"
+}
+###
+
+GET {{autenticacion_identity_HostAddress}}/test/public/
+###
+GET {{autenticacion_identity_HostAddress}}/test/authorize/
+###
+
+GET {{autenticacion_identity_HostAddress}}/test/authorize
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0dXNlcjEiLCJqdGkiOiI5ZTFiYmNmOS1lNGU4LTQ5YjAtYjc2NS1jMDcxZmJlZDdkZDMiLCJuYW1laWQiOiJ0ZXN0dXNlcjEiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6InRlc3R1c2VyMSIsImV4cCI6MTc4NDg1NzE3OSwiaXNzIjoiWW91cklzc3VlckhlcmUiLCJhdWQiOiJZb3VyQXVkaWVuY2VIZXJlIn0.sUuB-84sSm6UDwc5KsXLq5SidBLbXv69WSJFNITZuKE
+
+###
